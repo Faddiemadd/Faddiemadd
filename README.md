@@ -1,4 +1,4 @@
-# Hi, I'm Fady Emad 👋
+# Hi, I'm Fady 👋
 
 **Computer Science & AI student** at Capital University (Expected 2029) | Aspiring AI Engineer | Cairo, Egypt
 
